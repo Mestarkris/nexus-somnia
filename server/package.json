@@ -1,0 +1,9 @@
+{
+  "name": "nexus-server",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "viem": "^2.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
